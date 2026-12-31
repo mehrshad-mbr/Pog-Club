@@ -1,0 +1,82 @@
+# Credits and licences
+
+These must ship with the game.
+
+| What | Source | Licence |
+|---|---|---|
+| Fight motion | "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217." BVH version by Bruce Hahne (cgspeed.com). Muay Thai strikes: hips and trunk from this data, arms and legs shaped by hand. Throwing a bottle: a baseball pitch from this data (subject 124), shortened | Free for research and commercial projects |
+| Spinning hook kick | "Multimodal dataset of one Kyokushin karate athlete (B0367)", figshare, article 12925757 | CC0 |
+| Lettering: Anton | Copyright 2020 The Anton Project Authors | SIL Open Font License 1.1 (src/assets/Anton-OFL.txt) |
+| Lettering: Protest Revolution | Copyright 2013 The Protest Project Authors | SIL Open Font License 1.1 (src/assets/ProtestRev-OFL.txt) |
+| Lettering: Barlow Condensed | Copyright 2017 The Barlow Project Authors | SIL Open Font License 1.1 (src/assets/BarlowC-OFL.txt) |
+| Body, legs, and the shape the clothes are cut from | MakeHuman hm08, by way of AquaPog | CC0 1.0 |
+| Head shape | ICT-FaceKit Light, © 2020 USC Institute for Creative Technologies | MIT, notice must ship |
+| Fine face skin detail | Infinite, 3D Head Scan by Lee Perry-Smith, based on a work at www.triplegangers.com | CC BY 3.0 |
+| Bones and muscles, and the body's muscle relief | BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International | CC BY 4.0 |
+| Dojo surfaces: tatami, planks, plaster, cedar | Poly Haven: `tatami_mat`, `dark_wooden_planks`, `white_plaster_02`, `japanese_cedar_planks` | CC0 1.0 |
+| Candle flames: drawn by our own code, shape and movement studied from a real one | "Lighting and blowing of a candle", video by Giles Laurent on Wikimedia Commons, only watched | nothing copied |
+| Writing on the sign over the shrine | Font "Yuji Boku" by Kinuta Font Factory (github.com/google/fonts/tree/main/ofl/yujiboku); only the picture ships | SIL Open Font License 1.1 |
+| Club "Last Dance": carpet, leather, velvet, tiles | Poly Haven: `dirty_carpet`, `leather_red_02`, `velour_velvet`, `worn_tile_floor`, `long_white_tiles`, `dirty_tiles`, `interior_tiles` | CC0 1.0 |
+| Garden: cherry bark, moss, mud, lantern stone, scanned rocks | Poly Haven: `sakura_bark`, `forrest_ground_01`, `mud_forest`, `mossy_rock`, `rock_moss_set_02` | CC0 1.0 |
+| Added 28 December 2026: feet and bodies in water, punching bag (freesound.org) | aglinder (/265582), Robo9418 (/841834), launemax (/249930) and ChristopherJngs (/861369), steps and running in water; TRP (/616953), Luisa_Sanchez (/816825) and 16FPanskaLipovska_Katerina (/497917), punching bags | CC0 1.0 |
+| Water splashes, part of the same sounds | "40 CC0 water / splash / slime SFX" from OpenGameArt (opengameart.org/content/40-cc0-water-splash-slime-sfx), the ones AquaPog uses | CC0 1.0 |
+
+## Sounds
+
+Everything a body does starts from a real recording, then `tools/sounds.py` cuts, layers and mixes it. Only the room's echo is calculated. Everything here is CC0 1.0 unless it says otherwise.
+
+| Used for | Recording |
+|---|---|
+| Hits | "37 hits/punches" (opengameart.org/content/37-hitspunches); "Face/Body Being Punched" and "Face Being Punched 2" by elynch0901 (freesound.org/s/464492, /464491); "Punch in the face" by Huminaatio (/390462); "Realistic Punch" by JewTwinz (/244513); "Face Punch, Body Impact, 4x" by Kinoton (/503277) |
+| Punches from real fights | "R19-02-Boxing Fight or Sparring" by craigsmith (/483261); "Real punches, Kempo training" by RodrigoVR (/399174); "Punch in Skin 3" by wixnarara (/339623); "Close Combat Punches Face Stomach" by cjfilmmaker (freesound.org/s/328320, CC BY 3.0, creativecommons.org/licenses/by/3.0, cut and layered with other sounds); "Boxing ring floor vibration (contact microphone)" by felix.blume (/169320) |
+| Weight behind hits and falls | "12 wet towel hitting/falling/punching floor sounds" (opengameart.org/content/12-wet-towel-hittingfallingpunching-floor-sounds); "Wooden Floor Body Slams" by Project_Trident (/128103); "Body fall_02" by a deleted user (/346694); "Falling body hits the floor" by courtneyeck (/673424) |
+| Breaking bones | "Deep bone crack/break sfx" (opengameart.org/content/deep-bone-crackbreak-sfx); "Chicken Bone Break" and "Tearing Sinews, Breaking Bones" by qubodup (/211606, /211621) |
+| Blood | "Squish sounds effects" (opengameart.org/content/squish-sounds-effects) |
+| Added 25 December 2026: bones, fingers, teeth, swings and layers (all freesound.org, CC0) | Gammelsmurfen778 (/474001, /474003); Sheyvan (/523250); discofield (/756305); saha213131 (/685654); ericnorcross81 (/574752); LamaMakesMusic (/403646); ThunderQuads (/467198); Joao_Janz (/477640); spookymodem (/249811); Kinoton (/427979) |
+| Real breaks and groans (all freesound.org, CC0) | EcoDTR, a jaw popping (/27476); kemcdonald11, knuckles (/325316); ProductionNow, small bones breaking (/234235) and ripping a carcass (/234236); lolamadeus, chicken carcass (/166488); seachangeau (/387153), a deleted user (/171758), kentspublicdomain (/344680, /344681), micahlg (/413186), MrFossy (/547209), Halgrimm (/218895), groans | CC0 1.0 |
+| The fighters' voices: effort, pain and groans | "NPC/Player" Effort Grunts, Damage Grunts and Death Groans (Male), voiced and produced by VoiceBosch, published by SoundBiterSFX (freesound.org/s/731509, /731505, /731506). Cut up, equalised and levelled | CC BY 4.0, creativecommons.org/licenses/by/4.0. No AI copies of the voice |
+| Added 27 December 2026: teeth on the floor, noses and fingers (all freesound.org, CC0) | Kollim, dice (/832754); ellie.vanderlip, pebbles (/704379); Vaporpup, bone crunches (/573048 to /573051); GreatNate98 (/355052); roisin.gleeson, neck and finger cracks (/653113); kyles, a pencil snapping (/637746) |
+| Added 28 December 2026: footsteps, heavier hits, a heart (all freesound.org, CC0) | treblemaker69, bare feet on wood (/565609); LamaMakesMusic, barefoot steps on wood (/403600); ThabzMalik, barefoot on carpet (/767052); nicoproson, judo (/862876); Kinoton, power kicks (/586841); BarryTheWhite, smacks (/396345); Wigglesworth, hits (/853588); cryanrautha, body blows (/369324); satanicupsman, a crush (/144015); Kevinflo, a real heartbeat (/91258) | CC0 1.0 |
+| Added 28 December 2026 for the rain hall: paper, wood and rain (all freesound.org, CC0) | ScreamStudio (/392616), aldenroth2 (/272028) and VSokorelos (/346176), paper tearing; Deathscyp, wood breaking (/443293); shutup_outcast (/367826) and Elements-Library (/683793), sticks and twigs snapping; florianreichelt (/680153) and stecman (/569313), rain; CuboRodante, a knock on wood (/812363) | CC0 1.0 |
+| Added 28 December 2026 for the breakable shrine (all freesound.org, CC0) | geraldfiebig (/524999), Fission9 (/583310) and Sheyvan (/539334), crockery breaking; Rvgerxini (/477435) and vibe_crc (/59317), metal pieces falling | CC0 1.0 |
+| Added 29 December 2026 for the club "Last Dance": bottles, glasses, mirrors, floor squares (all freesound.org, CC0) | mgamabile (/440773), 221Beimesche (/336425), o_ciz (/475443), C_Rogers (/203368, /203377), unfa (/221528), Greg_Surr (/554565, /554568, /554570), lurpsis (/444134) | CC0 1.0 |
+| Swings | "Swishes Sound Pack" (opengameart.org/content/swishes-sound-pack) |
+| Voices and breath | "Medium Male Pain Grunts" by unfa (/610998); "Male Fight Grunts" by ale-batec (/511023); "Heavy Breathing" by Under7dude (/163383); "Heavy Breathing Man/Boy" by darranambler (/321669); "Heavy_Breathing" by AbuNijmeh (/319103); "Young male's heavy breathing" by ThabzMalik (/767046) |
+| Steps, cloth, scroll, night | "Barefoot walking footsteps wooden floor" by EricsSoundschmiede (/396055); "Jacket Rustle Aggressive 2" by jaredpass24 (/235243); "Parchment - Unroll" by Vrymaa (/753282); "Ambience Night Loop" by Nox_Sound (/482118) |
+
+## Music (samples)
+
+- Koto, shamisen, shakuhachi, taiko, cello, string and woodblock notes: Fluid (R3) GM soundfont, Creative Commons Attribution 3.0 US, https://creativecommons.org/licenses/by/3.0/us/ , via https://github.com/gleitz/midi-js-soundfonts (edited and mixed)
+- War drums, gong and cymbals: VSCO 2 Community Edition (https://github.com/sgossner/VSCO-2-CE) and Versilian Community Sample Library (https://github.com/sgossner/VCSL), both CC0 1.0
+- Shakuhachi: "Skakuhachi -12 Samples" by a deleted user (freesound.org/s/159550), CC0 1.0. Shamisen: "Japan_Shamisen_Amateur_Improv" by RutgerMuller (freesound.org/s/365262), CC0 1.0. Zither (dan tranh): Versilian Community Sample Library, CC0 1.0
+- Electric guitar: FreePats "Electric Guitar FSBS" (direct and dist1), CC0 1.0; Karoryfer Samples "Black And Green Guitars", CC0 1.0
+
+## Music of the club
+
+Eight songs supplied by the user, the first six made with a music AI.
+
+## Guitar amplifiers in the dojo music
+
+The guitar was played through Neural Amp Modeler captures of a Mesa Dual Rectifier and a Mesa Mark V and a recorded Marshall 1960A cabinet, from the public repository github.com/fnpngn/IR (captures made for TONE3000). Only the finished sound is in the game, none of the files.
+
+## Chairs, tables and speakers of the club (freesound.org, all Creative Commons 0)
+
+- https://freesound.org/people/issalcake/sounds/115918/ by issalcake
+- https://freesound.org/people/werrie.f_/sounds/594503/ by werrie.f_
+- https://freesound.org/people/SpliceSound/sounds/188219/ by SpliceSound
+
+Speaker cabinets (first four) and doors, added later the same day:
+
+- https://freesound.org/people/Breviceps/sounds/449955/ by Breviceps
+- https://freesound.org/people/Breviceps/sounds/447922/ by Breviceps
+- https://freesound.org/people/danlucaz/sounds/500283/ by danlucaz
+- https://freesound.org/people/Alex_hears_things/sounds/376666/ by Alex_hears_things
+- https://freesound.org/people/kyles/sounds/450786/ by kyles
+- https://freesound.org/people/kyles/sounds/451806/ by kyles
+- https://freesound.org/people/krnash/sounds/389811/ by krnash
+- https://freesound.org/people/hisoul/sounds/462662/ by hisoul
+- https://freesound.org/people/hisoul/sounds/462665/ by hisoul
+- https://freesound.org/people/SoundsForHim/sounds/395653/ by SoundsForHim
+- https://freesound.org/people/amholma/sounds/344360/ by amholma
+
+Cut and mixed by tools/clubsounds.py.
